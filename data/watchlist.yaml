@@ -8,6 +8,10 @@
 # url                  the film on Letterboxd
 # poster               image URL, fetched and resized at build time
 # why                  who recommended it, or why it's here; yours, never imported
+- title: Tuner
+  year: 2025
+  url: https://letterboxd.com/film/tuner/
+  poster: https://a.ltrbxd.com/resized/film-poster/1/2/3/4/8/7/8/1234878-tuner-0-600-0-900-crop.jpg?v=075156069b
 - title: The Nice Guys
   year: 2016
   url: https://letterboxd.com/film/the-nice-guys/
