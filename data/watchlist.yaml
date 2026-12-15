@@ -8,6 +8,26 @@
 # url                  the film on Letterboxd
 # poster               image URL, fetched and resized at build time
 # why                  who recommended it, or why it's here; yours, never imported
+- title: Tapping the Wire
+  year: 2007
+  url: https://letterboxd.com/film/tapping-the-wire/
+  poster: https://a.ltrbxd.com/resized/film-poster/7/4/6/9/0/3/746903-tapping-the-wire-0-600-0-900-crop.jpg?v=974f926a29
+- title: Love Actually
+  year: 2003
+  url: https://letterboxd.com/film/love-actually/
+  poster: https://a.ltrbxd.com/resized/film-poster/5/1/6/0/2/51602-love-actually-0-600-0-900-crop.jpg?v=02e0f1f133
+- title: Last Christmas
+  year: 2019
+  url: https://letterboxd.com/film/last-christmas-2019/
+  poster: https://a.ltrbxd.com/resized/film-poster/4/7/7/8/6/3/477863-last-christmas-0-600-0-900-crop.jpg?v=c5acc20c96
+- title: 'Spider-Man: Brand New Day'
+  year: 2026
+  url: https://letterboxd.com/film/spider-man-brand-new-day/
+  poster: https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-600-0-900-crop.jpg?v=ebe6beb4fc
+- title: You Can See Everything
+  year: 2026
+  url: https://letterboxd.com/film/you-can-see-everything/
+  poster: https://a.ltrbxd.com/resized/film-poster/1/6/2/9/4/4/3/1629443-you-can-see-everything-0-600-0-900-crop.jpg?v=84f6724d74
 - title: Tuner
   year: 2025
   url: https://letterboxd.com/film/tuner/
